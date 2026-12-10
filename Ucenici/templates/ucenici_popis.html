@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <title>Python Django početna stranica</title>
+</head>
+<body>
+    <h1>Popis učenika:</h1><table> 
+    <tr>
+      <th>ID</th>
+        <th>Ime</th>
+        <th>Prezime</th>
+        <th>Škola</th>
+      <th>Brisanje</th>
+    </tr>
+    {% for u in ucenici %}
+    <tr>
+      <td>{{u.ID}}</td>
+        <td>{{u.I}}</td>
+        <td>{{u.P}}</td>
+        <td>{{u.ID_skole}}</td>
+      <td><a href={% url "ucenici-brisanje" id=u.ID %} >OK</a></td>
+    </tr>
+    {% endfor %}
+    </table>
+  <a href='{% url "ucenici-dodavanje" %}' >Dodaj učenika</a>
+</body>
+</html>

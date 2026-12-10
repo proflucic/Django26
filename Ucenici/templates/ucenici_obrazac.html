@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Python Django dodavanje učenika</title>
+</head>
+<body>
+<h1>Unos podataka o učenicima:</h1>
+  <form method='POST'>
+  {% csrf_token %}
+  <table>
+        <tr>
+              <td>Ime</td>
+              <td><input type='text' id='ime' name='ime' /></td>
+        </tr>
+        <tr>
+              <td>Prezime</td>
+              <td><input type='text' id='prezime' name='prezime' /></td>
+        </tr>
+        <tr>
+              <td>ID škole</td>
+              <td><input type='text' id='datumR' name='datumR' /></td>
+        </tr>
+        <tr>
+              <td colspan='2'><input type='submit' value='Spremi' /></td>
+        </tr>
+  </table>				
+  </form>		
+
+
+</body>
+</html>
